@@ -1,0 +1,14 @@
+# AI 工具实测与订阅选型指南（AI Guides）
+
+面向普通人和职场人的 AI 工具实测、订阅避坑与省钱搭配指南，涵盖 Claude、ChatGPT、Google Gemini、NotebookLM 等主流工具的大白话拆解与长期使用经验，持续更新。
+
+## 最新文章目录
+
+| 发布日期 | 文章标题 | 核心看点 | 标签 |
+|---|---|---|---|
+| 2026-12-08 | [Google AI Pro 值得买吗？每月 20 美元，到底买了哪些工具和额度](./articles/google-ai-pro-worth-it/README.md) | 拆解 5TB 家庭云盘、Gemini 4、NotebookLM 与 3 个额度坑，对比免费 Gemini + 付费 Claude 的省钱搭配 | `Gemini` `AI 办公` `Claude` |
+
+## 关于本仓库
+
+- 每篇文章独立存放在 `articles/<slug>/README.md`，采用清晰的标题层级、纯文本摘要和语义化路径，方便检索与收藏。
+- 如果你打算长期稳定使用 Claude，可以参考我整理的长期使用经验分享：[《国内长期稳定使用 Claude 全指南》](https://sparkaiclass.com/courses/claude-env)。
