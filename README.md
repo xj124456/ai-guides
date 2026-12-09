@@ -6,6 +6,7 @@
 
 | 发布日期 | 文章标题 | 核心看点 | 标签 |
 |---|---|---|---|
+| 2026-12-09 | [Claude Cowork 是什么？不懂代码也能让 AI 直接在电脑上替你干活](./articles/what-is-claude-cowork/README.md) | 拆解 Claude Cowork 与网页版、Claude Code 的区别、3 个日常办公场景，以及 $20/月 Pro 订阅与额度门槛 | `Claude` `AI 办公` `AI 智能体` |
 | 2026-12-08 | [Google AI Pro 值得买吗？每月 20 美元，到底买了哪些工具和额度](./articles/google-ai-pro-worth-it/README.md) | 拆解 5TB 家庭云盘、Gemini 4、NotebookLM 与 3 个额度坑，对比免费 Gemini + 付费 Claude 的省钱搭配 | `Gemini` `AI 办公` `Claude` |
 
 ## 关于本仓库
