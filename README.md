@@ -6,6 +6,7 @@
 
 | 发布日期 | 文章标题 | 核心看点 | 标签 |
 |---|---|---|---|
+| 2026-12-12 | [国内长期稳定使用 Claude / Claude Code 排查清单与顺序指南](./articles/claude-stable-setup-guide/README.md) | 拆解常见订阅被拒与突发验证原因、正确 5 步配置顺序、订阅前自检清单、两种验证弹窗决策树及月度真实成本 | `Claude` `Claude Code` `效率提升` |
 | 2026-12-11 | [Gemini 4 型号速查与选型指南：Hydrogen、Neon、Carbon 完整对照](./articles/gemini-4-models-explained/README.md) | 拆解 Gemini 4 化学元素三档定位、Argon 被 Neon 替代真相、订阅与 API 计费边界、2 套可复制提示词及免费 Hydrogen + 付费 Claude 组合 | `Gemini` `Claude` `AI 办公` |
 | 2026-12-10 | [ChatGPT Plus 值得买吗？2026 年 $20 与 $200 档位对比、共享额度池规则与预算决策指南](./articles/chatgpt-plus-worth-it/README.md) | 拆解免费版、Plus 与 Pro 真实差别、共享额度池与 5 小时限流坑、省额 Prompt 模板及免费 ChatGPT + 付费 Claude 组合 | `ChatGPT` `Claude` `AI 办公` |
 | 2026-12-09 | [Claude Cowork 是什么？不懂代码也能让 AI 直接在电脑上替你干活](./articles/what-is-claude-cowork/README.md) | 拆解 Claude Cowork 与网页版、Claude Code 的区别、3 个日常办公场景，以及 $20/月 Pro 订阅与额度门槛 | `Claude` `AI 办公` `AI 智能体` |
