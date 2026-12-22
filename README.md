@@ -6,6 +6,7 @@
 
 | 发布日期 | 文章标题 | 核心看点 | 标签 |
 |---|---|---|---|
+| 2026-12-22 | [孩子用 AI 学习速查指南：分年龄用法、提示型提示词与家长检查清单](./articles/kids-learn-with-ai/README.md) | 拆解近千名高中生实验（练习 +48%、考试 −17%）、ChatGPT / Gemini / Claude 年龄规定、分阶段用法、2 套可复制提示词与 5 分钟检查清单 | `ChatGPT` `Gemini` `Claude` `AI 学习` |
 | 2026-12-21 | [2027 年普通人用 AI 赚头 1 万美元速查指南：7 个枯燥小生意切口、8 客户账本与可复制提示词](./articles/ai-make-money-2027/README.md) | 拆解 Andon Labs 15 家 AI 自主创业全亏损实验、高盛小企业 76% vs 14% 落差、7 个低竞争枯燥切口、30 分钟免费样品法、8 客户 $10,050 账本与 50 条消息诊断表 | `Claude` `ChatGPT` `Gemini` `AI 智能体` |
 | 2026-12-14 | [NotebookLM 实战速查指南：免费版上限、Studio 玩法与 Claude 搭配方案](./articles/notebooklm-guide/README.md) | 拆解 NotebookLM 免费版 50 份资料与 5 小时滚动额度真相、3 步上手流程、3 套可复制提示词模板（合同排雷/中文播客/复盘简报）及免费 NotebookLM + 付费 Claude 分工 | `Gemini` `NotebookLM` `Claude` |
 | 2026-12-13 | [GPT-6.3 Astra 刚发布：ChatGPT 模型选型与 Plus 限流避坑速查（2026 年 12 月版）](./articles/chatgpt-models-and-limits/README.md) | 拆解 GPT-6.3 Astra 与 GPT-6.2 Sol 核心分工、思考档位吃额度真相、3 条防限流硬规则、2 套可复制提示词模板及 $20/月订阅决策清单 | `ChatGPT` `Claude` `AI 办公` |
