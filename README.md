@@ -6,6 +6,7 @@
 
 | 发布日期 | 文章标题 | 核心看点 | 标签 |
 |---|---|---|---|
+| 2026-12-25 | [让 AI 写作有人味：排查表、3 步流程与可复制提示词速查](./articles/make-ai-writing-sound-human/README.md) | 6 种 AI 味的成因与补法、采访 / 学语气写开头 / 挑刺 3 步流程、5 套可复制提示词、要求改写对照表与交稿前检查清单 | `Claude` `ChatGPT` `AI 写作` |
 | 2026-12-23 | [用 Claude 赚钱的 8 种方法速查：真实收入对比、选择清单与可复制提示词](./articles/claude-8-ways-ledger/README.md) | 拆解一位不会写代码的创业者 8 个月 51.4 万美元的公开账本（软件约 $315,000、卖源代码 $97）、哪些不是从零开始、按条件选择表、5 套可复制提示词与动手前检查清单 | `Claude` `Claude Code` `AI 副业` |
 | 2026-12-22 | [孩子用 AI 学习速查指南：分年龄用法、提示型提示词与家长检查清单](./articles/kids-learn-with-ai/README.md) | 拆解近千名高中生实验（练习 +48%、考试 −17%）、ChatGPT / Gemini / Claude 年龄规定、分阶段用法、2 套可复制提示词与 5 分钟检查清单 | `ChatGPT` `Gemini` `Claude` `AI 学习` |
 | 2026-12-21 | [2027 年普通人用 AI 赚头 1 万美元速查指南：7 个枯燥小生意切口、8 客户账本与可复制提示词](./articles/ai-make-money-2027/README.md) | 拆解 Andon Labs 15 家 AI 自主创业全亏损实验、高盛小企业 76% vs 14% 落差、7 个低竞争枯燥切口、30 分钟免费样品法、8 客户 $10,050 账本与 50 条消息诊断表 | `Claude` `ChatGPT` `Gemini` `AI 智能体` |
